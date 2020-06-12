@@ -1,5 +1,5 @@
 ###  Codebase questions
-* I see `toc` and `tpl` being used as parameters many `proto._render...` functions. What do they stand for
+* I see `toc` and `tpl` being used as parameters many `proto._render...` functions. What do they stand for?
   * `toc` is short for Table of Contents and `tpl` is Template
 
 * What does the magic number `768px` represent in `src/themes/basic/_layout.styl`
